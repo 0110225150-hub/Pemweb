@@ -51,12 +51,10 @@
         ],
         "post-autoload-dump": [
             "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
-<<<<<<< HEAD
+
             "@php artisan package:discover --ansi",
             "@php artisan filament:upgrade"
-=======
-            "@php artisan package:discover --ansi"
->>>>>>> d1bf440c3fb55a2377bf6e682006a3f58219c7e2
+
         ],
         "post-update-cmd": [
             "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
