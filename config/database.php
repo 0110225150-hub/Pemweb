@@ -16,12 +16,8 @@ return [
     | is explicitly specified when you execute a query / statement.
     |
     */
-
-<<<<<<< HEAD
-    'default' => env('DB_CONNECTION', 'sqlite'),
-=======
+    // 'default' => env('DB_CONNECTION', 'sqlite'),
     'default' => env('DB_CONNECTION', 'mysql'),
->>>>>>> d1bf440c3fb55a2377bf6e682006a3f58219c7e2
 
     /*
     |--------------------------------------------------------------------------
