@@ -1,12 +1,11 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-<<<<<<< HEAD
 
 Route::get('/', function () {
     return view('welcome');
 });
-=======
+
 use App\Http\Controllers\StaffController;
 
 Route::get('/', function () {
@@ -26,4 +25,3 @@ Route::get('/login', function () {
 })->name('login');
 
 Route::resource('staff', StaffController::class);
->>>>>>> d1bf440c3fb55a2377bf6e682006a3f58219c7e2
