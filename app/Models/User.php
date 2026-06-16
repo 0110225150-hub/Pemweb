@@ -7,11 +7,14 @@ use Database\Factories\UserFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Spatie\Permission\Traits\HasRoles;
+use Spatie\Permission\Models\Role;
+use Spatie\Permission\Models\Permission;
 
 class User extends Authenticatable
 {
     /** @use HasFactory<UserFactory> */
-    use HasFactory, Notifiable;
+    use HasFactory, Notifiable, HasRoles;
 
     /**
      * The attributes that are mass assignable.
@@ -22,6 +25,7 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
+        'is_admin',
     ];
 
     /**
@@ -46,15 +50,9 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
-}
-<<<<<<< HEAD
-=======
 
-namespace App\Models;
-use Illuminate\Database\Eloquent\Model;
-class Staff extends Model
-{
-    protected $table = 'staff';
-    protected $fillable = ['nip', 'nama', 'gender', 'alamat', 'email', 'foto'];
+    public function is_admin()
+    {
+        return $this->is_admin == true;
+    }
 }
->>>>>>> d1bf440c3fb55a2377bf6e682006a3f58219c7e2
